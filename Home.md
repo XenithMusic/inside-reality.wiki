@@ -67,4 +67,4 @@ Safety classes of realities depend on several factors. Most notably:
 
 The class assigned to a reality is typically the highest class present.
 
-A list of realities can be found *here*. (link soon!)
+A list of realities can be found *here*.
